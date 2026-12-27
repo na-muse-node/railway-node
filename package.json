@@ -1,0 +1,1 @@
+{"description":"Node web app","engines":{"node":">=18"},"main":"index.js","name":"railway-node","private":true,"scripts":{"start":"node index.js"},"version":"1.0.0"}
